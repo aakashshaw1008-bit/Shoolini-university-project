@@ -7,3 +7,4 @@
 [Sia - Cheap Thrills (Lyrics) ft. Sean Paul.mp3](https://github.com/user-attachments/files/36317013/Sia.-.Cheap.Thrills.Lyrics.ft.Sean.Paul.mp3)
 [song.mp3](https://github.com/user-attachments/files/36317018/song.mp3)
 [song2.mp3](https://github.com/user-attachments/files/36317014/song2.mp3)
+[Naino Ne Baandhi - Lyrical _ Gold _ Akshay Kumar _ Mouni Roy _ Arko.mp3](https://github.com/user-attachments/files/36317111/Naino.Ne.Baandhi.-.Lyrical._.Gold._.Akshay.Kumar._.Mouni.Roy._.Arko.mp3)
